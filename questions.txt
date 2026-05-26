@@ -1,0 +1,5 @@
+What is Python?|programming language
+What is AI?|artificial intelligence
+Name a basic Python data type used for text.|string
+Which keyword is used to define a function in Python?|def
+What does UI stand for?|user interface
